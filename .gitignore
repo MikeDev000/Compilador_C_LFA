@@ -1,5 +1,7 @@
 # Archivos generados por el build
 ccheck
+ccheck.exe
+
 *.o
 lex.yy.c
 parser.tab.c
